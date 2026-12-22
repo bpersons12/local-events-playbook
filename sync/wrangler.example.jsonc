@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "<worker-name>",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-22",
+  "workers_dev": true,
+  "preview_urls": false,
+  // logs would keep visitors' IP addresses; `wrangler tail` still works
+  "observability": { "enabled": false },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    // only the API runs code: the page itself stays free, and up, even past the daily request limit
+    "run_worker_first": ["/api/*"]
+  },
+  // paste the id that `wrangler kv namespace create` prints (it is not a secret)
+  "kv_namespaces": [{ "binding": "PICKS", "id": "<KV_NAMESPACE_ID>" }]
+  // No SYNC_KEY secret = open mode: sync works for anyone with the address (README.md, "Open mode").
+  // To ask for a key again: `wrangler secret put SYNC_KEY`. Never write it here.
+}

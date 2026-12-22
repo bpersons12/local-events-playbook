@@ -1,0 +1,9 @@
+.wrangler/
+node_modules/
+.dev.vars*
+.env*
+wrangler.jsonc
+# backups hold names: keep them outside the repo
+backups/
+picks-*.json
+local-*.json

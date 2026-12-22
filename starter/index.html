@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#FFFEFB">
+<meta name="color-scheme" content="light">
+<title>Maple Harbor Weekend: Dec 22–27, 2026</title>
+<meta name="description" content="Things to do near Maple Harbor (fictional), Dec 22–27, 2026: dinners, lights, music, games. Save picks and compare lists.">
+<style>
+:root{--bg:#FFFEFB;--ink:#1A1A1A;--mut:#5A564E;--line:#CFC8BB;--rule:#9A9283;--acc:#8B1E2D;
+--serif:"Iowan Old Style","Palatino Linotype",Charter,Georgia,serif;
+--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+--top:env(safe-area-inset-top,0px);--bot:env(safe-area-inset-bottom,0px);color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--sans);overflow-x:hidden;padding-left:env(safe-area-inset-left,0);padding-right:env(safe-area-inset-right,0)}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4{margin:0}
+
+.hero{padding:calc(24px + var(--top)) 20px 14px}
+.heroin{max-width:720px;margin:0 auto}
+h1{font:600 28px/1.15 var(--serif)}
+.sub{margin:6px 0 0;color:var(--mut);font-size:16px}
+
+.tabs{position:sticky;top:0;z-index:10;display:flex;overflow-x:auto;padding:var(--top) 2px 0;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 1 0;min-width:44px;min-height:52px;padding:4px 1px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--mut);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;cursor:pointer}
+.tab .t1{font-weight:600;font-size:15px}.tab .t2{font-size:15px;min-height:17px}
+.tab.on{color:var(--ink);border-bottom-color:var(--acc)}
+/* days are narrow; Saved and Family are lists, so they are wider, set apart by a rule and counted in words */
+.tab .t2{white-space:nowrap}
+.tab.wide{flex:1.5 1 0;min-width:50px}
+.tab.first{border-left:1px solid var(--line)}
+@media (min-width:760px){.tabs{justify-content:center}.tab,.tab.wide{flex:0 0 auto;padding:4px 14px}}
+
+main{max-width:720px;margin:0 auto;padding:8px 16px calc(40px + var(--bot))}
+.dd{font:600 22px/1.25 var(--sans);margin:20px 0 4px}
+.dn,.mut{color:var(--mut);margin:4px 0 8px;font-size:16px}
+.sec{font:600 19px/1.25 var(--serif);color:var(--ink);margin:34px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.pt{font:600 16px/1.2 var(--sans);margin:18px 0 0;padding-top:14px;border-top:1px solid var(--rule);color:var(--mut)}
+/* links get a 44px tap height without moving the text */
+.rp a,.dl a{display:inline-block;min-width:44px;padding:10px 0}
+.rp a,.dl a{margin:-10px 0}
+
+.row{border-bottom:1px solid var(--line)}
+.rh{display:flex;align-items:flex-start}
+.rt{flex:1;min-width:0;display:grid;grid-template-columns:54px 1fr;gap:0 8px;text-align:left;background:none;border:0;padding:10px 0;min-height:56px;cursor:pointer}
+.tm{font-size:15px;font-weight:700;color:var(--ink);line-height:1.3;padding-top:3px;font-variant-numeric:tabular-nums}
+.tms{font-size:13px;padding-top:5px}
+.tx{min-width:0}
+.ti{display:block;font:600 17px/1.25 var(--serif)}
+.row.top .ti{font-size:18px}
+@media (min-width:600px){.ti{font-size:18px}.row.top .ti{font-size:19px}}
+.pl{display:block;color:var(--mut);font-size:16px;line-height:1.35;margin-top:1px}
+.ds{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.35;margin-top:1px}
+.rt[aria-expanded=true] .ds{display:none}
+.tg{color:var(--acc);font-weight:500}
+.sv{flex:none;min-width:46px;min-height:44px;margin-top:8px;padding:0 0 0 4px;border:0;background:none;color:var(--acc);font-weight:600;cursor:pointer;text-align:right}
+.hb{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin:-1px -6px 0 0;padding:0;border:0;background:none;color:var(--mut);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hb .hi{fill:none;stroke:currentColor;stroke-width:1.75}
+.hb[aria-pressed=true]{color:#8B1E2D}.hb[aria-pressed=true] .hi{fill:#8B1E2D}
+.hb:focus-visible{outline:3px solid var(--ink);outline-offset:-3px;border-radius:8px}
+.hb.ht{justify-content:flex-start;gap:8px;margin:0;padding:0 10px 0 0;color:var(--ink);font-weight:600}
+.hb.ht .hi{color:var(--mut)}.hb.ht[aria-pressed=true] .hi{color:#8B1E2D}
+@media (prefers-reduced-motion:no-preference){.hb.pop .hi{animation:hpop 150ms ease-out}@keyframes hpop{50%{transform:scale(1.18)}}}
+.sv[data-rm]{color:var(--mut);font-weight:500}
+.rp{margin:-4px 0 10px 62px;font-size:16px}
+.ovl{color:var(--acc)}.mutx{color:var(--mut)}
+.rx{padding:0 0 14px 62px}
+.dl{display:grid;grid-template-columns:72px 1fr;gap:6px 12px;margin:2px 0 8px;font-size:16px}
+.dl dt{color:var(--mut)}.dl dd{margin:0;overflow-wrap:anywhere}
+.nt{margin:6px 0;font-size:16px}
+.days{display:flex;flex-wrap:wrap;gap:0 18px}
+
+
+.who{margin:0;padding:16px;background:#F3EDE1;border-top:3px solid var(--ink)}
+.wq{margin:0;font:600 24px/1.2 var(--serif)}
+.ws{margin:4px 0 12px}
+.wb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.wbtn{min-height:52px;min-width:44px;padding:0 4px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:18px;font-weight:600;cursor:pointer}
+.wbtn[aria-pressed=true]{background:var(--ink);color:#fff}
+@media (min-width:600px){.wb{grid-template-columns:repeat(5,1fr)}}
+.wl{margin:4px 0 0;color:var(--mut);font-size:16px}.wl strong{color:var(--ink)}
+#who{max-width:720px;margin:0 auto;padding:0 16px}#who .who{margin:4px 0 12px}#who .wl{margin:0 0 10px;padding:2px 0}#who.nudge .who{animation:wnudge 900ms ease-out}@keyframes wnudge{from{box-shadow:0 0 0 4px var(--acc)}to{box-shadow:0 0 0 0 transparent}}
+.wl .lk{min-height:44px;padding:0 6px}
+@media (min-width:700px){#who{max-width:848px}}
+.btn,.lk{min-height:44px;min-width:44px;padding:0;border:0;background:none;color:var(--acc);font-weight:600;font-size:17px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn:hover,.lk:hover{text-decoration:underline}
+.lk{font-size:16px;font-weight:500}
+.btn.solid{justify-content:center;min-height:48px;padding:0 20px;background:var(--acc);color:#fff}
+.btn.solid:hover{text-decoration:none;background:#6F1623}
+.lk.in{font-size:inherit;min-width:0}
+.send{margin:12px 0 0}
+.smsg{margin:6px 0 0;font-weight:600}.smsg:empty{display:none}
+.man{display:block;margin-top:6px;font-weight:400}
+.again{margin-top:28px}
+.gone{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:6px 0;border-bottom:1px solid var(--line);color:var(--mut)}
+.gone .lk,.added .lk{flex:none;text-align:right}
+.fst{margin:4px 0}
+.fmsg{margin:12px 0;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-weight:600}
+.fmsg:focus{outline:none}
+/* every collapsible block: closed until tapped, name and count in the bar */
+.blk{border-bottom:1px solid var(--rule)}
+.blk.f{margin-top:34px;border-top:1px solid var(--rule)}
+.blk summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:8px 4px 8px 0;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.blk summary::-webkit-details-marker{display:none}
+.blk summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 4px 0 0;border:solid var(--acc);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.blk[open]>summary::after{margin-top:4px;transform:rotate(225deg)}
+.blk summary h3{font:600 19px/1.25 var(--serif)}
+.blk summary h3 span{color:var(--mut);font-weight:400}
+.blk[open]>summary{border-bottom:1px solid var(--line)}
+.blk>.pt:first-of-type{border-top:0;margin-top:0}
+.blk .row:last-child{border-bottom:0}
+.combine{margin-top:18px}
+.combine[open]{padding-bottom:16px}
+.combine .lab{margin:12px 0 0}
+.added{list-style:none;margin:12px 0 0;padding:0}
+.added li{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line)}
+.ico{flex:none}
+.lab{display:block;font-weight:600;margin:14px 0 6px}
+textarea,input[type=text]{width:100%;font:16px/1.4 var(--sans);padding:10px 12px;border:1px solid #8a857a;border-radius:0;background:#fff;color:var(--ink);min-height:44px}
+textarea{resize:vertical}
+.err{color:var(--acc);margin:6px 0;min-height:1px;font-size:16px}
+.warn{margin:12px 0;font-size:16px;color:var(--acc)}
+.plist{padding-left:20px;margin:6px 0}.plist li{margin:4px 0;min-height:28px}
+.plist a{display:inline-block;padding:10px 0}
+
+.ft{width:100%;border-collapse:collapse;font-size:16px}
+.ft th{text-align:left;font-weight:600;color:var(--mut);font-size:16px;padding:6px 8px 6px 0;border-bottom:1px solid var(--ink)}
+.ft td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ft .dayrow th{font-size:16px;color:var(--ink);padding-top:18px;border-bottom:1px solid var(--line)}
+.ft .multi .c-wh{color:var(--acc);font-weight:600}
+@media (max-width:699px){
+ .ft thead{display:none}
+ .ft,.ft tbody,.ft tr,.ft td,.ft th{display:block}
+ .ft tr{padding:10px 0;border-bottom:1px solid var(--line)}
+ .ft td{border:0;padding:1px 0}
+ .ft td.c-day,.ft td.c-tm{display:inline-block;margin-right:8px}
+ .ft td:empty{display:none}
+ .ft .c-ti{font-weight:600}
+ .ft .c-day:not(:empty)::before,.ft .c-tm::before{content:none}
+ .ft td.c-tm,.ft td.c-tn,.ft td.c-day{color:var(--mut)}
+ .ft td.c-wh::before{content:"Picked by ";color:var(--mut);font-weight:400}
+ .ft .dayrow{padding:0;border:0}
+}
+@media (min-width:700px){main{max-width:880px}.heroin,footer .inner{max-width:848px}.hero,footer{padding-left:16px;padding-right:16px}.ft{table-layout:fixed}.ft th:nth-child(1){width:70px}.ft th:nth-child(2){width:80px}.ft th:nth-child(4){width:120px}.ft th:nth-child(5){width:190px}}
+
+#toast{position:fixed;left:50%;bottom:calc(20px + var(--bot));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 18px;font-size:16px;opacity:0;pointer-events:none;transition:.2s;z-index:60;max-width:90vw}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{padding:12px 20px calc(24px + var(--bot));color:var(--mut);font-size:16px}
+footer .inner{max-width:720px;margin:0 auto;border-top:1px solid var(--line);padding-top:16px}
+footer p{margin:0 0 4px}
+.nojs{max-width:720px;margin:0 auto;padding:16px}
+.nojs li{margin:6px 0}
+#printarea{display:none}
+.pi{border-bottom:1px solid #ccc;padding:6px 0;break-inside:avoid}.pi h4{margin:0}.pi p{margin:2px 0;font-size:14px}.pd h3{border-bottom:2px solid #000;margin-top:18px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{
+ body.printing>*:not(#printarea){display:none!important}
+ body.printing #printarea{display:block!important;padding:0 8px}
+ body{background:#fff;color:#000;font-size:12pt}
+ .hero,footer,.tabs,button{display:none!important}
+ a{color:#000}
+}
+
+</style>
+</head>
+<body>
+<header id="hd" class="hero"></header>
+<div id="whowrap"><div id="who"></div><div id="notice"></div></div>
+<nav id="tabs" class="tabs" aria-label="Days"></nav>
+<main id="main"></main>
+<footer id="ft"><div class="inner"><p>Times are Eastern. Hours and holiday closings change; check the source or call.</p><button type="button" class="lk" data-act="printall">Print everything</button></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="printarea"></div>
+<noscript><div class="nojs"><h1>Maple Harbor Weekend, Dec 22–27, 2026</h1><p>Saving needs JavaScript, which is off here (Messages and Mail previews turn it off). Open this page in Safari to save picks. Below is every item by day. Dec 26 is a blocked day in this example. Check times and phone numbers before you go.</p><h3>Tue Dec 22 (2)</h3><ul><li data-id="lantern-lights"><strong>Lantern Lights at Example Gardens</strong> – 5–8 pm · Port Alder · 555-0101 · <a href="https://example.com/gardens/lights">source</a><br><em>Call 555-0101 and ask if timed tickets are sold out for tonight.</em></li><li data-id="harbor-brewing-trivia"><strong>Trivia night at Example Harbor Brewing</strong> – 7–9 pm · Maple Harbor · 555-0100 · <a href="https://example.com/harbor-brewing/events">source</a></li></ul><h3>Wed Dec 23 (2)</h3><p class="ml"><strong>Live music:</strong> Jazz trio at Sample Bistro (7 pm, Jazz, ends 8:30 pm)</p><ul><li data-id="lantern-lights"><strong>Lantern Lights at Example Gardens</strong> – 5–8 pm · Port Alder · 555-0101 · <a href="https://example.com/gardens/lights">source</a><br><em>Call 555-0101 and ask if timed tickets are sold out for tonight.</em></li><li data-id="jazz-trio-bistro"><strong>Jazz trio at Sample Bistro</strong> – 7:00–8:30 pm · Port Alder · 555-0102 · <a href="https://example.com/bistro/music">source</a><br><em>Call 555-0102 and ask if the Wednesday set runs on Dec 23.</em></li></ul><h3>Thu Dec 24 – Christmas Eve (1)</h3><ul><li data-id="eve-prix-fixe"><strong>Christmas Eve prix-fixe at Sample Inn</strong> – 5–9 pm · Maple Harbor · 555-0103 · <a href="https://example.com/inn/holiday-dinner">source</a></li></ul><h3>Fri Dec 25 – Christmas, evening only (1)</h3><ul><li data-id="eve-prix-fixe"><strong>Christmas Eve prix-fixe at Sample Inn</strong> – 5–9 pm · Maple Harbor · 555-0103 · <a href="https://example.com/inn/holiday-dinner">source</a></li></ul><h3>Sun Dec 27 (2)</h3><p class="ml"><strong>Live music:</strong> Sunday brunch with live music at Example Winery (10 am, Acoustic folk, ends 1 pm)</p><ul><li data-id="sunday-brunch-music"><strong>Sunday brunch with live music at Example Winery</strong> – 10 am–1 pm · Port Alder · 555-0104 · <a href="https://example.com/winery/brunch">source</a><br><em>Call 555-0104 and ask for a table for 4 at 11:00.</em></li><li data-id="lantern-lights"><strong>Lantern Lights at Example Gardens</strong> – 5–8 pm · Port Alder · 555-0101 · <a href="https://example.com/gardens/lights">source</a><br><em>Call 555-0101 and ask if timed tickets are sold out for tonight.</em></li></ul><h3>Any day – open most days (1)</h3><ul><li data-id="harbor-museum"><strong>Maple Harbor Maritime Museum</strong> – Open daily 10 am–4 pm, closed Dec 24 and 25 · Maple Harbor · 555-0105 · <a href="https://example.com/museum">source</a><br><em>Call 555-0105 and ask for holiday-week hours.</em></li></ul></div></noscript>
+<script>
+/* DATA: everything the page shows. Edit here, then run `node build.js` in the starter folder.
+   ALL ITEMS BELOW ARE FICTIONAL. Maple Harbor does not exist; phone numbers use the 555-0100 range.
+   Fields (see ../../web-page-playbook.md for the full table):
+   id (stable slug, never an array index), t title, d days ['22','23','24','25','27','any'],
+   a area (loc | new | far), y type key from TYPES, c confidence h/m/l,
+   s/e start/end 'HH:MM' (24h) or null, w human time text, where, addr (for Maps), pr price,
+   ph phone (string, or [[label,num],...]), l source link, l2 second source link, n notes,
+   cta (what to do + exact question; required for Low), ev evidence string with a date, dr drive minutes (est.),
+   rank {day:1..5} = top picks that day (3-5 per day), book (book ahead), call (call first),
+   flex (can leave early / seat early; not flagged late), late (explicit override),
+   mus:true + genre (live-music block), part ('am'|'mid'|'eve' for untimed items), fav (group favourite). */
+const DATA_VERSION = '2026-12-22.1';
+
+/* Day keys are hard-coded in ui.js (view names d22, d23 ...) and in tests. To change the dates,
+   search the starter for '22' and "d22" and update DAYS, WEEKDAY, parseHash and todayView together. */
+const DAYS = [
+{"k":"22","ab":"Tue","num":"22","n":"Tue Dec 22","s":"","note":"Example note: one plain sentence about the day, facts only."},
+{"k":"23","ab":"Wed","num":"23","n":"Wed Dec 23","s":"","note":"Example note. Book the dinner today."},
+{"k":"24","ab":"Thu","num":"24","n":"Thu Dec 24","s":"Christmas Eve","note":"Example note. Expect early closings."},
+{"k":"25","ab":"Fri","num":"25","n":"Fri Dec 25","s":"Christmas, evening only","note":"Example note. Options are thin. Nothing starts before 4:00 pm."},
+{"k":"27","ab":"Sun","num":"27","n":"Sun Dec 27","s":"","note":"Example note. Brunch with music, then the museum."},
+{"k":"any","ab":"Any","num":"","n":"Any day","s":"open most days","note":""}
+];
+const AREAS = [
+{"k":"loc","n":"Maple Harbor area","ab":"Maple Harbor"},
+{"k":"new","n":"Port Alder","ab":"Port Alder"},
+{"k":"far","n":"The city and farther","ab":"The city"}
+];
+const TYPES = [
+{"k":"food","n":"Food & special menus"},
+{"k":"music","n":"Live music"},
+{"k":"trivia","n":"Trivia & bar nights"},
+{"k":"lights","n":"Lights"},
+{"k":"games","n":"Games & interactive fun"},
+{"k":"shows","n":"Shows, theater & holiday films"},
+{"k":"movies","n":"Movies"},
+{"k":"out","n":"Museums, tours & outdoors"},
+{"k":"sports","n":"Games on TV / in person"}
+];
+/* Old ids that were merged or renamed. An old shared list still imports because resolveKey follows this map. */
+const ALIASES = {
+ "old-harbor-trivia": "harbor-brewing-trivia"
+};
+const E = [
+{"id":"harbor-brewing-trivia","t":"Trivia night at Example Harbor Brewing","d":["22"],"a":"loc","y":"trivia","c":"h","s":"19:00","e":"21:00","w":"7–9 pm","where":"Example Harbor Brewing, 1 Example St, Maple Harbor","addr":"1 Example St, Maple Harbor","pr":"Free to play","ph":"555-0100","l":"https://example.com/harbor-brewing/events","n":"Fictional official events page lists this date.","cta":"","ev":"Official events page, Dec 22","dr":10,"rank":{"22":3}},
+{"id":"lantern-lights","t":"Lantern Lights at Example Gardens","d":["22","23","27"],"a":"new","y":"lights","c":"m","s":"17:00","e":"20:00","w":"5–8 pm","where":"Example Gardens, 2 Sample Ave, Port Alder","addr":"2 Sample Ave, Port Alder","pr":"$20 adults","ph":"555-0101","l":"https://example.com/gardens/lights","n":"Timed tickets. Closed Dec 24 and 25.","cta":"Call 555-0101 and ask if timed tickets are sold out for tonight.","ev":"Third-party listing, Dec 20","dr":30,"book":true,"rank":{"22":5,"27":4}},
+{"id":"jazz-trio-bistro","t":"Jazz trio at Sample Bistro","d":["23"],"a":"new","y":"music","mus":true,"genre":"jazz","c":"m","s":"19:00","e":"20:30","w":"7:00–8:30 pm","where":"Sample Bistro, 3 Demo Rd, Port Alder","addr":"3 Demo Rd, Port Alder","pr":"No cover","ph":"555-0102","l":"https://example.com/bistro/music","n":"Weekly Wednesday set. Dinner is separate.","cta":"Call 555-0102 and ask if the Wednesday set runs on Dec 23.","ev":"Venue Instagram post, Dec 21","dr":30,"call":true,"rank":{"23":4}},
+{"id":"eve-prix-fixe","t":"Christmas Eve prix-fixe at Sample Inn","d":["24","25"],"a":"loc","y":"food","c":"h","s":"17:00","e":"21:00","w":"5–9 pm","where":"Sample Inn, 4 Placeholder Ln, Maple Harbor","addr":"4 Placeholder Ln, Maple Harbor","pr":"$95 per person","ph":"555-0103","l":"https://example.com/inn/holiday-dinner","l2":"https://example.com/inn/reservations","n":"Reservations by email only.","cta":"","ev":"Official page, Dec 18","dr":5,"book":true,"call":true,"flex":true,"rank":{"24":5,"25":5}},
+{"id":"sunday-brunch-music","t":"Sunday brunch with live music at Example Winery","d":["27"],"a":"new","y":"music","mus":true,"genre":"acoustic folk","c":"m","s":"10:00","e":"13:00","w":"10 am–1 pm","where":"Example Winery, 5 Vine Rd, Port Alder","addr":"5 Vine Rd, Port Alder","pr":"Menu prices","ph":"555-0104","l":"https://example.com/winery/brunch","n":"Solo acoustic player listed on the winery page.","cta":"Call 555-0104 and ask for a table for 4 at 11:00.","ev":"Official page, Dec 19","dr":35,"flex":true,"rank":{"27":5}},
+{"id":"harbor-museum","t":"Maple Harbor Maritime Museum","d":["any"],"a":"loc","y":"out","c":"m","s":null,"e":null,"w":"Open daily 10 am–4 pm, closed Dec 24 and 25","where":"Maple Harbor Maritime Museum, 6 Dock St, Maple Harbor","addr":"6 Dock St, Maple Harbor","pr":"$12","ph":"555-0105","l":"https://example.com/museum","n":"Fictional museum. Daylight item, shown in each day's own list.","cta":"Call 555-0105 and ask for holiday-week hours.","ev":"Official page, Dec 15","dr":8,"part":"mid"}
+];
+/* "Where to check" box: places that probably have something but publish nothing findable */
+const TIPS = {
+  "intro": "These places had nothing posted. Call to ask:",
+  "places": [
+    ["Example Tavern, Maple Harbor", "555-0106"],
+    ["Sample Pub, Port Alder", "555-0107"]
+  ],
+  "links": [
+    ["Example county tourism events calendar", "https://example.com/tourism/events"],
+    ["Example town library calendar", "https://example.com/library/calendar"]
+  ]
+};
+
+</script>
+<script>
+/* LOGIC: pure functions (no DOM). Unit-tested with node. Needs DAYS, TYPES, AREAS, ALIASES from data.js */
+const STORE_KEY = 'trip.saved.v1';
+const FAMILY_KEY = 'trip.family.v1';
+const USER_KEY = 'trip.user.v1';
+/* PLACEHOLDER: the fixed list of people who pick. Replace with your group's first names (unique, no punctuation). The LAST name is also the fallback if you want an "Other" entry. */
+const USERS = ['Alex', 'Blake', 'Casey', 'Drew'];
+/* optional nicknames that map to a USERS entry, lower-case letters only */
+const NEAR = {alexander: 'Alex', lex: 'Alex'};
+/* one of the five names (case-insensitive, a few obvious near matches) or null */
+function matchUser(n) {
+  const k = String(n == null ? '' : n).toLowerCase().replace(/[^a-z]/g, '');
+  if (!k) return null;
+  const u = USERS.find(x => x.toLowerCase() === k);
+  return u || NEAR[k] || null;
+}
+/* daylight walks and sights listed for "any" day: shown inside each day's own area, saved per day as slug@day */
+const DAYLIGHT_DAYS = ['22', '23', '24', '27'];
+const isAnyDaylight = it => !!it.d && it.d.includes('any') && it.d.length === 1 && (it.part === 'am' || it.part === 'mid' || it.y === 'out' || /daylight/i.test(it.w || ''));
+const LATE_AFTER = '21:30';
+
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toMin = t => { if (!t) return null; const m = /^(\d\d):(\d\d)$/.exec(t); return m ? (+m[1]) * 60 + (+m[2]) : null; };
+const dayInfo = k => DAYS.find(d => d.k === k);
+/* plain label beside the date; a day's own "s" text in data.js comes first */
+const DAY_LABELS = {}; // optional plain label beside a date, e.g. {'23': 'Big dinner'}
+const dayLabel = d => d.s || DAY_LABELS[d.k] || '';
+const typeInfo = k => TYPES.find(t => t.k === k);
+const areaInfo = k => AREAS.find(a => a.k === k);
+const explicitDays = it => it.d.filter(x => x !== 'any');
+const isMulti = it => explicitDays(it).length > 1;
+
+function itemLate(it) {
+  if (typeof it.late === 'boolean') return it.late;
+  return !!(it.e && it.e > LATE_AFTER && !it.flex);
+}
+function itemEndsEarly(it) { return !itemLate(it) && !!it.e && it.e <= LATE_AFTER; }
+
+function phones(it) {
+  if (!it.ph) return [];
+  if (typeof it.ph === 'string') return [{label: '', num: it.ph, href: telHref(it.ph)}];
+  return it.ph.map(p => ({label: p[0], num: p[1], href: telHref(p[1])}));
+}
+function telHref(n) { const dg = String(n).replace(/\D/g, ''); return dg.length >= 10 ? 'tel:+1' + dg.slice(-10) : ''; }
+function mapsUrl(it) { const q = it.addr || it.where; return q ? 'https://maps.apple.com/?q=' + encodeURIComponent(q) : ''; }
+
+/* Tags: only what changes what the reader does. Priority order, max two. */
+function rowTags(it) {
+  const t = [];
+  if (it.call || (it.c === 'l' && it.cta)) t.push('Call first');
+  if (it.book) t.push('Book ahead');
+  if (it.c === 'l') t.push('Unconfirmed');
+  return t.slice(0, 2);
+}
+function badgeList(it) { return rowTags(it).map(t => ({cls: t === 'Call first' ? 'call' : t === 'Book ahead' ? 'book' : 'low', t})); }
+/* part of day by start time: morning before 11:00, midday 11:00 to 15:59, evening 16:00 on */
+function dayPart(it) {
+  const m = toMin(it.s); if (m === null) return it.part === 'am' ? 'morning' : (it.part === 'mid' || isAnyDaylight(it)) ? 'midday' : 'none';
+  return m < 660 ? 'morning' : m < 960 ? 'midday' : 'evening';
+}
+const DAY_PARTS = [['morning', 'Morning'], ['midday', 'Midday'], ['evening', 'Evening'], ['none', 'Time not listed']];
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+/* "Checked Dec 18, 2026" from the evidence string, or '' when it has no date */
+function checkedText(ev) {
+  const s = String(ev || '');
+  let m = /(\d{4})-(\d\d)-(\d\d)/.exec(s);
+  if (m) return 'Checked ' + MON[+m[2] - 1] + ' ' + (+m[3]) + ', ' + m[1];
+  m = /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (\d{1,2})\b/.exec(s);
+  if (m) return 'Checked ' + m[1] + ' ' + (+m[2]) + ', 2026';
+  return '';
+}
+
+const fmt = t => { const m = toMin(t); if (m === null) return ''; const h = Math.floor(m / 60), mm = m % 60; return ((h + 11) % 12 + 1) + (mm ? ':' + String(mm).padStart(2, '0') : '') + (h < 12 ? ' am' : ' pm'); };
+const timeCol = it => it.s ? fmt(it.s) + (itemLate(it) && it.e ? ' to ' + fmt(it.e) : '') : (it.w || 'Time not listed');
+
+/* ---- save keys: "slug" for single-day or any-day items, "slug@23" for one chosen day of a multi-day item ---- */
+function saveKey(it, day) { return ((isMulti(it) || isAnyDaylight(it)) && day && day !== 'any') ? it.id + '@' + day : it.id; }
+function parseKey(key) { const i = String(key).indexOf('@'); return i < 0 ? {id: key, day: null} : {id: key.slice(0, i), day: key.slice(i + 1)}; }
+function resolveKey(key, items) {
+  const p = parseKey(key);
+  let id = p.id;
+  if (ALIASES[id]) id = ALIASES[id];
+  const item = items.find(e => e.id === id);
+  if (!item) return null;
+  let day = p.day;
+  const ex = explicitDays(item);
+  if (day && !item.d.includes(day) && !(isAnyDaylight(item) && DAYLIGHT_DAYS.includes(day))) return null;
+  if (!day) day = ex.length ? ex[0] : 'any';
+  return {key, item, day, needsDay: !p.day && ex.length > 1};
+}
+
+/* ---- ordering ---- */
+function cmpTime(a, b) {
+  const x = toMin(a.s), y = toMin(b.s);
+  if (x === null && y === null) return a.t.localeCompare(b.t);
+  if (x === null) return 1; if (y === null) return -1;
+  return x - y || a.t.localeCompare(b.t);
+}
+function picksFor(items, day) { return items.filter(e => e.rank && e.rank[day]).sort(cmpTime); }
+function moreFor(items, day) { const pk = new Set(picksFor(items, day).map(e => e.id)); return items.filter(e => e.d.includes(day) && !pk.has(e.id)).sort(cmpTime); }
+
+/* ---- live music: every item flagged mus in data.js for that day, any area, by time (nearer area first on a tie) ---- */
+const areaRank = it => AREAS.findIndex(a => a.k === it.a);
+function musicFor(items, day) {
+  return items.filter(e => e.mus && e.d.includes(day)).sort((a, b) => { const x = toMin(a.s), y = toMin(b.s); return x === y ? areaRank(a) - areaRank(b) || cmpTime(a, b) : cmpTime(a, b); });
+}
+/* genre and end time for a music row. For a meal with music the listed end is the kitchen's, not the band's, so it is left out. */
+function musicMeta(it) {
+  const out = [];
+  if (it.genre) out.push(it.genre[0].toUpperCase() + it.genre.slice(1));
+  if (it.e && it.y !== 'food' && !musicLate(it)) out.push('ends ' + fmt(it.e));
+  return out;
+}
+function musicLate(it) { return it.y !== 'food' && (it.late === true || (!!it.e && (it.e > LATE_AFTER || it.e < it.s))); }
+
+/* ---- calendar for a list of save keys ---- */
+/* A clash only matters between two things with a fixed start (a show, a game, a set).
+   Dinner, lights, museums, arcades and long open-house music are drop-in, so they are never flagged. */
+const FIXED_TYPES = ['trivia', 'music', 'shows', 'movies', 'sports'];
+function isFixedTime(it) {
+  const s = toMin(it.s), e = toMin(it.e);
+  return s !== null && !it.flex && FIXED_TYPES.includes(it.y) && (e === null || e - s <= 210);
+}
+function overlapsOf(entries) {
+  const iv = entries.map(en => {
+    if (!isFixedTime(en.item)) return null;
+    const s = toMin(en.item.s), e = toMin(en.item.e); return [s, e !== null ? e : s + 60];
+  });
+  entries.forEach((en, i) => {
+    en.overlaps = [];
+    if (!iv[i]) return;
+    entries.forEach((o, j) => { if (i !== j && iv[j] && iv[i][0] < iv[j][1] && iv[j][0] < iv[i][1]) en.overlaps.push(o.item.t); });
+  });
+}
+function calendarFor(keys, items) {
+  const groups = DAYS.map(d => ({day: d.k, entries: []}));
+  const unknown = [];
+  const seen = new Set();
+  keys.forEach(k => {
+    if (seen.has(k)) return; seen.add(k);
+    const r = resolveKey(k, items);
+    if (!r) { unknown.push(k); return; }
+    groups.find(g => g.day === r.day).entries.push({key: k, item: r.item, day: r.day, needsDay: r.needsDay});
+  });
+  groups.forEach(g => { g.entries.sort((a, b) => cmpTime(a.item, b.item)); overlapsOf(g.entries); });
+  return {groups: groups.filter(g => g.entries.length), unknown};
+}
+
+/* ---- sharing ---- */
+function cleanName(n) { return String(n || '').replace(/[:\n\r,]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 24); }
+function shareCode(name, keys) { return 'TRIP1:' + cleanName(name) + ':' + keys.join(','); }
+/* name is one of the five (or null when the sender is not one of them); raw keeps what was written */
+function parseShareAll(text) {
+  const out = []; const re = /TRIP1:([^:\n\r]{0,40}):([A-Za-z0-9@,\-_.]*)/g; let m;
+  while ((m = re.exec(String(text || '')))) out.push({name: matchUser(m[1]), raw: cleanName(m[1]) || 'Someone', keys: m[2].split(',').filter(Boolean)});
+  return out;
+}
+const picksText = n => n + (n === 1 ? ' pick' : ' picks');
+/* what a paste will do: one entry per person (their last message wins), plus what could not be used */
+function importPlan(text) {
+  const by = new Map(), unknown = [];
+  parseShareAll(text).forEach(p => {
+    if (!p.name) { if (!unknown.includes(p.raw)) unknown.push(p.raw); return; }
+    by.delete(p.name); by.set(p.name, [...new Set(p.keys)]);
+  });
+  const all = [...by].map(([name, keys]) => ({name, keys}));
+  return {added: all.filter(p => p.keys.length), empty: all.filter(p => !p.keys.length).map(p => p.name), unknown};
+}
+const listText = lists => lists.map(l => l.name + ' (' + picksText(l.keys.length) + ')').join(', ');
+function importLine(plan) {
+  const out = [];
+  if (plan.added.length) out.push('Added ' + listText(plan.added) + '.');
+  if (plan.empty.length) out.push('No picks in the text from ' + plan.empty.join(', ') + '.');
+  if (plan.unknown.length) out.push('Skipped ' + plan.unknown.join(', ') + ': the name must be ' + USERS.slice(0, -1).join(', ') + ' or ' + USERS[USERS.length - 1] + '.');
+  return out.join(' ');
+}
+function parseShare(text) { return parseShareAll(text)[0] || null; }
+/* Text to paste straight into Claude. First line names the sender, one line per pick, last line is the code. */
+function readableText(name, keys, items, dateStr) {
+  const cal = calendarFor(keys, items);
+  const who = cleanName(name) || 'me';
+  const out = ['FAMILY PICKS from ' + who + (dateStr ? ', ' + dateStr : '')];
+  cal.groups.forEach(g => {
+    g.entries.forEach(en => {
+      const it = en.item; const town = townOf(it); const v = String(it.where || '').split(',')[0].trim();
+      const place = v && v !== town ? v + ', ' + town : town;
+      out.push(dayInfo(g.day).n + ' | ' + timeCol(it) + ' | ' + it.t + ' | ' + place + ' | id:' + en.key);
+    });
+  });
+  cal.unknown.forEach(k => out.push('not on this version | id:' + k));
+  out.push('CODE: ' + shareCode(name, keys));
+  return out.join('\n');
+}
+
+/* town for a row: last part of "where" when it looks like a town, else the area name */
+function townOf(it) {
+  const parts = String(it.where || '').split(',').map(x => x.trim()).filter(Boolean);
+  let last = parts.length > 1 ? parts[parts.length - 1].replace(/\s+(RI|R\.I\.|MA|CT)$/i, '') : '';
+  if (!last || /\d/.test(last) || /^(RI|MA|CT)$/i.test(last)) last = areaInfo(it.a).ab;
+  return last;
+}
+
+/* ---- family merge ---- */
+function mergeFamily(lists, items) {
+  const byKey = new Map(); const unknownMap = new Map();
+  lists.forEach(L => {
+    new Set(L.keys).forEach(k => {
+      const r = resolveKey(k, items);
+      if (!r) { if (!unknownMap.has(k)) unknownMap.set(k, []); unknownMap.get(k).push(L.name); return; }
+      const canon = r.item.id + (r.needsDay ? '' : (parseKey(k).day ? '@' + parseKey(k).day : ''));
+      if (!byKey.has(canon)) byKey.set(canon, {key: canon, item: r.item, day: r.day, names: [], needsDay: r.needsDay});
+      const en = byKey.get(canon); if (!en.names.includes(L.name)) en.names.push(L.name);
+    });
+  });
+  const groups = DAYS.map(d => ({day: d.k, entries: []}));
+  byKey.forEach(en => groups.find(g => g.day === en.day).entries.push(en));
+  groups.forEach(g => { g.entries.sort((a, b) => b.names.length - a.names.length || cmpTime(a.item, b.item)); });
+  return {
+    groups: groups.filter(g => g.entries.length), total: USERS.length,
+    waiting: USERS.filter(u => !lists.some(l => l.name === u && l.keys.length)),
+    unknown: [...unknownMap].map(([key, names]) => ({key, names})),
+    shared: [...byKey.values()].filter(e => e.names.length > 1).sort((a, b) => b.names.length - a.names.length || cmpTime(a.item, b.item))
+  };
+}
+
+/* ---- storage with in-memory fallback ---- */
+function createStore(getStorage) {
+  const mem = {};
+  let ok = true; let onFail = null;
+  function read(key) {
+    try { const st = getStorage(); const v = st.getItem(key); if (v !== null) { mem[key] = v; return v; } } catch (e) { ok = false; }
+    return mem[key] !== undefined ? mem[key] : null;
+  }
+  function write(key, val) {
+    mem[key] = val;
+    try { getStorage().setItem(key, val); } catch (e) { if (ok) { ok = false; } if (onFail) onFail(); }
+  }
+  function load(key, dflt) { try { const v = read(key); return v ? JSON.parse(v) : dflt; } catch (e) { return dflt; } }
+  let me = load(STORE_KEY, {name: '', ids: [], updated: 0});
+  if (!me || !Array.isArray(me.ids)) me = {name: '', ids: [], updated: 0};
+  let user = matchUser(read(USER_KEY)) || matchUser(me.name);
+  let fam = load(FAMILY_KEY, {lists: []});
+  if (!fam || !Array.isArray(fam.lists)) fam = {lists: []};
+  const saveMe = () => { me.updated = Date.now(); write(STORE_KEY, JSON.stringify(me)); };
+  const saveFam = () => write(FAMILY_KEY, JSON.stringify(fam));
+  return {
+    isOk: () => ok, probe: () => { try { const st = getStorage(); st.setItem('trip.probe', '1'); st.removeItem('trip.probe'); } catch (e) { ok = false; } return ok; }, onFail: f => { onFail = f; },
+    name: () => user || '', user: () => user || '', setUser: n => { const u = matchUser(n); if (!u) return false; user = u; write(USER_KEY, u); return true; },
+    keys: () => me.ids.slice(), has: k => me.ids.includes(k), count: () => me.ids.length,
+    toggle: k => { const i = me.ids.indexOf(k); if (i >= 0) me.ids.splice(i, 1); else me.ids.push(k); saveMe(); return i < 0; },
+    remove: k => { me.ids = me.ids.filter(x => x !== k); saveMe(); },
+    imports: () => fam.lists.map(l => ({name: l.name, keys: l.keys.slice(), updated: l.updated})),
+    addImport: (name, keys) => {
+      name = matchUser(name); if (!name) return null;
+      const ex = fam.lists.find(l => l.name === name);
+      if (ex) { ex.keys = keys; ex.updated = Date.now(); } else fam.lists.push({name, keys, updated: Date.now()});
+      saveFam(); return name;
+    },
+    removeImport: name => { fam.lists = fam.lists.filter(l => l.name !== name); saveFam(); }
+  };
+}
+
+/* ---- static HTML (used for the no-JS fallback and for printing everything) ---- */
+function itemStaticHTML(it) {
+  const ph = phones(it).map(p => (p.label ? esc(p.label) + ' ' : '') + (p.href ? '<a href="' + p.href + '">' + esc(p.num) + '</a>' : esc(p.num))).join(' \u00b7 ');
+  const mp = mapsUrl(it);
+  const bs = badgeList(it).map(b => '<span class="b ' + b.cls + '">' + esc(b.t) + '</span>').join(' ');
+  return '<article class="pi" data-id="' + esc(it.id) + '"><h4>' + esc(it.t) + '</h4>' +
+    '<p class="pm"><strong>' + esc(it.w || 'Time not listed') + '</strong> \u00b7 ' + esc(areaInfo(it.a).ab) + (it.dr ? ' \u00b7 ~' + it.dr + ' min drive' : '') + '</p>' +
+    '<p>' + bs + '</p>' +
+    '<p>' + esc(it.where || '') + (it.pr ? ' \u00b7 ' + esc(it.pr) : '') + '</p>' +
+    (ph ? '<p>Phone: ' + ph + '</p>' : '<p>Phone: not listed</p>') +
+    (mp ? '<p>Map: <a href="' + esc(mp) + '">' + esc(it.addr || it.where) + '</a></p>' : '') +
+    (it.n ? '<p>' + esc(it.n) + '</p>' : '') +
+    (it.cta ? '<p class="pc">' + esc(it.cta) + '</p>' : '') +
+    (it.l ? '<p>Source: <a href="' + esc(it.l) + '">' + esc(it.l) + '</a></p>' : '<p>No source link. Call.</p>') +
+    '<p class="pe">' + esc(checkedText(it.ev) || (it.ev ? 'Checked: ' + it.ev : '')) + '</p></article>';
+}
+function itemCompactHTML(it) {
+  const ph = phones(it).map(p => (p.label ? esc(p.label) + ' ' : '') + (p.href ? '<a href="' + p.href + '">' + esc(p.num) + '</a>' : esc(p.num))).join(' \u00b7 ') || 'phone not listed';
+  return '<li data-id="' + esc(it.id) + '"><strong>' + esc(it.t) + '</strong> \u2013 ' + esc(it.w || 'time not listed') + ' \u00b7 ' + esc(areaInfo(it.a).ab) + ' \u00b7 ' + ph +
+    (it.l ? ' \u00b7 <a href="' + esc(it.l) + '">source</a>' : ' \u00b7 no link; call') + (it.cta ? '<br><em>' + esc(it.cta) + '</em>' : '') + '</li>';
+}
+function musicLineHTML(items, day) {
+  const l = musicFor(items, day);
+  return l.length ? '<p class="ml"><strong>Live music:</strong> ' + l.map(it => esc(it.t) + ' (' + esc([timeCol(it)].concat(musicMeta(it), musicLate(it) ? ['Late'] : []).join(', ')) + ')').join('; ') + '</p>' : '';
+}
+function compactListHTML(items) {
+  let h = '';
+  DAYS.forEach(d => {
+    const list = items.filter(e => e.d.includes(d.k)).sort(cmpTime);
+    if (!list.length) return;
+    h += '<h3>' + esc(d.n) + (dayLabel(d) ? ' \u2013 ' + esc(dayLabel(d)) : '') + ' (' + list.length + ')</h3>' + musicLineHTML(items, d.k) + '<ul>' + list.map(itemCompactHTML).join('') + '</ul>';
+  });
+  return h;
+}
+function staticListHTML(items) {
+  let h = '';
+  DAYS.forEach(d => {
+    const list = items.filter(e => e.d.includes(d.k)).sort(cmpTime);
+    if (!list.length) return;
+    h += '<section class="pd"><h3>' + esc(d.n) + (dayLabel(d) ? ' \u2013 ' + esc(dayLabel(d)) : '') + ' (' + list.length + ')</h3>' + (d.note ? '<p>' + esc(d.note) + '</p>' : '') + musicLineHTML(items, d.k) + list.map(itemStaticHTML).join('') + '</section>';
+  });
+  return h;
+}
+
+
+</script>
+<script>
+/* UI: DOM code. Uses globals from data.js and logic.js. No modals: everything expands or renders in place. */
+(function () {
+  const $ = s => document.querySelector(s);
+  const store = createStore(() => window.localStorage);
+  store.probe();
+  store.onFail(() => { renderNotice(); });
+
+  let view = 'd22';          // d22 d23 d24 d25 d27 | mine | family
+  let uid = 0;
+  let choosing = false;      // 'Change' opened the five-name choice in place
+  let asked = false;         // first-save prompt shown once per page load
+  let pendingSend = false;   // tapped Send before choosing a name: the name tap finishes the job
+  const gone = new Set();    // removed on Saved during this visit: the row stays as an Undo line
+  const COMBINER = 'Alex';  // the one person who builds the combined list
+  let combineOpen = null;    // null = default (closed, except for the combiner before the first import)
+  let famMsg = '';           // result line after adding or removing a list
+  let undoImp = null;        // last removed list, for Undo
+  const WEEKDAY = {'22': 'Tuesday', '23': 'Wednesday', '24': 'Thursday', '25': 'Friday', '27': 'Sunday'};
+
+  const todayView = () => { const d = new Date(); if (d.getFullYear() === 2026 && d.getMonth() === 11 && [22, 23, 24, 25, 27].includes(d.getDate())) return 'd' + d.getDate(); return d.getDate() === 26 && d.getMonth() === 11 && d.getFullYear() === 2026 ? 'd27' : 'd22'; };
+  const dayOfView = v => v.slice(1);
+  function parseHash() { const m = /^#(d22|d23|d24|d25|d27|mine|family)$/.exec(location.hash); view = m ? m[1] : (view || todayView()); }
+  function setHash() { try { history.replaceState(history.state, '', '#' + view); } catch (e) { /* file:// in some browsers */ } }
+  const dateStr = () => new Date().toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
+  const dayLong = k => (WEEKDAY[k] ? WEEKDAY[k] + ', Dec ' + k : dayInfo(k).n);
+
+  /* ---------- rows ---------- */
+  const HEART = '<svg class="hi" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.2-9.2C1.6 8 3.4 4.8 6.6 4.8c2 0 3.5 1.1 5.4 3.1 1.9-2 3.4-3.1 5.4-3.1 3.2 0 5 3.2 3.8 6.5-1.7 4.6-9.2 9.2-9.2 9.2z" stroke-linejoin="round"/></svg>';
+  const saveLabel = (on, lab) => (on ? 'Saved' : 'Save') + (lab ? ' ' + lab : '');
+  const ariaSave = (on, t) => on ? 'Remove ' + t + ' from saved' : 'Save ' + t;
+  /* txt: heart plus a plain status word (expanded detail); otherwise heart only with a screen-reader label */
+  function saveBtn(key, lab, title, txt) {
+    const on = store.has(key);
+    return '<button type="button" class="hb' + (txt ? ' ht' : '') + '" data-save="' + esc(key) + '" data-lab="' + esc(lab || '') + '" data-title="' + esc(title || '') + '"' + (txt ? ' data-txt="1"' : ' aria-label="' + esc(ariaSave(on, title)) + '"') + ' aria-pressed="' + on + '">' + HEART + (txt ? '<span class="hl">' + esc(saveLabel(on, lab)) + '</span>' : '') + '</button>';
+  }
+  const venue = it => String(it.where || '').split(',')[0].trim() || townOf(it);
+  function detailsHTML(it, key, noSave) {
+    const ph = phones(it); const mp = mapsUrl(it); const chk = checkedText(it.ev);
+    let h = '<dl class="dl">';
+    if (it.w && it.w !== timeCol(it)) h += '<dt>Hours</dt><dd>' + esc(it.w) + '</dd>';
+    if (it.where) h += '<dt>Where</dt><dd>' + esc(it.where) + (mp ? '<br><a href="' + esc(mp) + '" target="_blank" rel="noopener">Open in Maps</a>' : '') + '</dd>';
+    if (ph.length) h += '<dt>Phone</dt><dd>' + ph.map(p => (p.label ? esc(p.label) + ' ' : '') + (p.href ? '<a href="' + p.href + '">' + esc(p.num) + '</a>' : esc(p.num))).join('<br>') + '</dd>';
+    if (it.pr) h += '<dt>Price</dt><dd>' + esc(it.pr) + '</dd>';
+    if (it.l) { let host = it.l; try { host = new URL(it.l).hostname.replace(/^www\./, ''); } catch (e) { /* keep url */ } h += '<dt>Source</dt><dd><a href="' + esc(it.l) + '" target="_blank" rel="noopener">' + esc(host) + '</a></dd>'; }
+    else h += '<dt>Source</dt><dd>No link. Call.</dd>';
+    if (it.l2) { let host2 = it.l2; try { host2 = new URL(it.l2).hostname.replace(/^www\./, ''); } catch (e) { /* keep url */ } h += '<dt>Source</dt><dd><a href="' + esc(it.l2) + '" target="_blank" rel="noopener">' + esc(host2) + '</a></dd>'; }
+    if (chk) h += '<dt>Checked</dt><dd>' + esc(chk.replace(/^Checked /, '')) + '</dd>';
+    h += '</dl>';
+    if (it.fav) h += '<p class="nt">Favourite of the family.</p>';
+    if (it.n) h += '<p class="nt">' + esc(it.n) + '</p>';
+    if (it.cta) h += '<p class="nt">' + esc(it.cta) + '</p>';
+    if (isAnyDaylight(it)) h += '<div class="days">' + DAYLIGHT_DAYS.map(k => saveBtn(it.id + '@' + k, dayInfo(k).ab + ' ' + dayInfo(k).num, it.t, true)).join('') + '</div>';
+    else if (isMulti(it)) h += '<div class="days">' + explicitDays(it).map(k => saveBtn(it.id + '@' + k, dayInfo(k).ab + ' ' + dayInfo(k).num, it.t, true)).join('') + '</div>';
+    else if (!noSave) h += '<div class="days">' + saveBtn(key, '', it.t, true) + '</div>';
+    return h;
+  }
+  /* o: {day, overlaps, needsDay, key, top, mine, music}. music = show genre and end time; mine = a row on Saved: Remove instead of Save, no description */
+  function rowHTML(it, o) {
+    o = o || {};
+    const day = o.day || 'any';
+    const key = o.key || saveKey(it, day);
+    const id = 'x' + (++uid);
+    const tags = rowTags(it).concat(o.music && musicLate(it) ? ['Late'] : []);
+    const ph = phones(it).find(p => p.href);
+    const meta = [townOf(it)];
+    if (it.dr) meta.push(it.dr + ' min');
+    if (o.music) meta.push(...musicMeta(it));
+    if (it.pr && it.pr.length <= 12 && tags.length < 2 && !/listed/i.test(it.pr)) meta.push(it.pr);
+    const mhtml = esc(meta.join(' \u00b7 ')) + (tags.length ? ' \u00b7 <span class="tg">' + tags.map(esc).join(' \u00b7 ') + '</span>' : '');
+    const ds = it.n && !o.mine ? '<span class="ds">' + esc(it.n) + '</span>' : '';
+    const sv = o.mine ? '<button type="button" class="sv" data-rm="' + esc(key) + '" aria-label="Remove ' + esc(it.t) + '">Remove</button>' : saveBtn(key, '', it.t);
+    return '<article class="row' + (o.top ? ' top' : '') + '" data-id="' + esc(it.id) + '"><div class="rh"><button type="button" class="rt" data-x aria-expanded="false" aria-controls="' + id + '">' +
+      '<span class="tm' + (isAnyDaylight(it) ? ' tms' : '') + '">' + esc(isAnyDaylight(it) ? 'Daylight' : timeCol(it)) + '</span><span class="tx"><span class="ti">' + esc(it.t) + '</span><span class="pl">' + mhtml + '</span>' + ds + '</span></button>' + sv + '</div>' +
+      (tags.includes('Call first') && ph ? '<p class="rp">Call <a href="' + ph.href + '">' + esc(ph.num) + '</a></p>' : '') +
+      (o.overlaps && o.overlaps.length ? '<p class="rp mutx">Overlaps with ' + esc(o.overlaps.join(', ')) + '</p>' : '') +
+      (o.needsDay ? '<p class="rp ovl">On several days. Open the row and choose one.</p>' : '') +
+      '<div class="rx" id="' + id + '" hidden>' + detailsHTML(it, key, o.mine) + '</div></article>';
+  }
+  const rowsHTML = (list, day, o) => list.map(it => rowHTML(it, Object.assign({day}, o))).join('');
+  function partsHTML(list, day, o) {
+    return DAY_PARTS.map(p => { const l = list.filter(it => dayPart(it) === p[0]); return l.length ? '<h4 class="pt">' + p[1] + '</h4>' + rowsHTML(l, day, o) : ''; }).join('');
+  }
+
+  /* ---------- who is picking ---------- */
+  const nameBtns = () => '<div class="wb">' + USERS.map(u => '<button type="button" class="wbtn" data-user="' + u + '" aria-pressed="' + (store.user() === u) + '">' + u + '</button>').join('') + '</div>';
+  /* top of every view: the first step until a name is chosen, then one quiet line */
+  function whoHTML() {
+    const me = store.user();
+    if (me && !choosing) return '<p class="wl">Picking as <strong>' + esc(me) + '</strong> \u00b7 <button type="button" class="lk" data-act="who">Change</button></p>';
+    const line = me ? 'Tap a name. The picks saved here move to that name.' : pendingSend ? 'Tap your name to send your picks.' : 'Start here. Tap your name, then tap the heart on what you like.';
+    return '<section class="who" aria-labelledby="whoq"><h2 class="wq" id="whoq">Who\u2019s picking?</h2><p class="ws">' + line + '</p>' + nameBtns() +
+      (me ? '<button type="button" class="lk" data-act="whono">Keep ' + esc(me) + '</button>' : '') + '</section>';
+  }
+  const isDay = () => view !== 'mine' && view !== 'family';
+  /* on day pages only the block changes, so open rows stay open and the page does not jump */
+  function refreshWho() { $('#who').innerHTML = whoHTML(); }
+  /* one chooser, in the header: scroll to it and move focus there */
+  function showWho() { window.scrollTo(0, 0); const w = $('#who'); w.classList.remove('nudge'); void w.offsetWidth; w.classList.add('nudge'); const f = $('#who .wbtn') || $('#who [data-act=who]'); if (f) f.focus({preventScroll: true}); }
+  function holdPlace(el, fn) {
+    const y = el ? el.getBoundingClientRect().top : 0; fn();
+    if (el && el.isConnected) window.scrollBy(0, el.getBoundingClientRect().top - y);
+  }
+  function chooseUser(u, btn) {
+    const send = pendingSend;
+    store.setUser(u); choosing = false; pendingSend = false; combineOpen = null;
+    refreshWho(); if (view === 'family') render(true);
+    toast('Picking as ' + u);
+    if (send) { render(true); doShare($('[data-act=share]')); return; }
+    const f = $('#who [data-act=who]'); if (f) f.focus({preventScroll: true});
+  }
+
+  /* ---------- header, tabs, notice ---------- */
+  function renderHeader() {
+    $('#hd').innerHTML = '<div class="heroin"><h1>Maple Harbor Weekend</h1><p class="sub">Tuesday, Dec 22 to Sunday, Dec 27, 2026. Dec 26 is a blocked day in this example.</p></div>';
+  }
+  function renderTabs() {
+    const n = store.count(), fam = familyLists().length, sent = store.imports().length;
+    const tab = (v, cls, a, b, lab) => '<button type="button" class="tab' + cls + (view === v ? ' on' : '') + '" data-view="' + v + '"' + (view === v ? ' aria-current="page"' : '') + (lab ? ' aria-label="' + lab + '"' : '') + '><span class="t1">' + a + '</span>' + b + '</button>';
+    let h = DAYS.filter(d => d.k !== 'any').map(d => tab('d' + d.k, '', d.ab, '<span class="t2">' + d.num + '</span>')).join('');
+    h += tab('mine', ' wide first', 'Saved', '<span class="t2" id="cnt">' + picksText(n) + '</span>');
+    h += tab('family', ' wide', 'Family', '<span class="t2">' + (sent ? fam + ' of ' + USERS.length : 'All') + '</span>', 'Family, everyone\u2019s picks' + (sent ? ', ' + fam + ' of ' + USERS.length + ' in' : ''));
+    $('#tabs').innerHTML = h;
+    const on = $('#tabs .on'); if (on) { const t = $('#tabs'); t.scrollLeft = on.offsetLeft - (t.clientWidth - on.offsetWidth) / 2; }
+  }
+  function renderNotice() {
+    const el = $('#notice'); if (!el) return;
+    el.innerHTML = store.isOk() ? '' : '<p class="warn" role="status">This browser will not keep your picks. Send them from Saved before you close the page.</p>';
+  }
+  function updateCounts() { const c = $('#cnt'); if (c) c.textContent = picksText(store.count()); }
+
+  /* ---------- day view ---------- */
+  /* a block is always built closed; only a tap opens it, and nothing remembers it */
+  const block = (name, n, body) => '<details class="blk"><summary><h3>' + esc(name) + ' <span>(' + n + ')</span></h3></summary>' + body + '</details>';
+  function dayHTML(dk) {
+    const day = dayInfo(dk);
+    const dayItems = E.filter(e => e.d.includes(dk));
+    const picks = picksFor(E, dk);
+    let h = '<h2 class="dd">' + esc(dayLong(dk)) + (dayLabel(day) ? ' \u00b7 ' + esc(dayLabel(day)) : '') + '</h2>';
+    if (day.note) h += '<p class="dn">' + esc(day.note) + '</p>';
+    if (picks.length) h += '<h3 class="sec">Top picks</h3>' + rowsHTML(picks, dk, {top: true});
+    const daylight = DAYLIGHT_DAYS.includes(dk);
+    const anyAll = E.filter(e => e.d.includes('any') && e.d.length === 1);
+    const anyDay = daylight ? anyAll.filter(isAnyDaylight) : [];
+    const anytime = anyAll.filter(e => !isAnyDaylight(e)).sort(cmpTime);
+    const anytimeBlock = anytime.length ? block('Anytime', anytime.length, rowsHTML(anytime, 'any')) : '';
+    if (anytime.length <= 3) h += anytimeBlock;
+    const more = moreFor(E, dk).concat(anyDay).sort(cmpTime);
+    const rest = more.filter(e => e.y !== 'sports');
+    AREAS.forEach(a => {
+      const list = rest.filter(e => e.a === a.k);
+      if (list.length) h += block(a.n, list.length, partsHTML(list, dk));
+    });
+    const mus = musicFor(E, dk); // cross-listed: these rows also stay in Top picks and their area
+    if (mus.length) h += block('Live music', mus.length, rowsHTML(mus, dk, {music: true}));
+    const sp = more.filter(e => e.y === 'sports');
+    if (sp.length) h += block('On TV and in person', sp.length, rowsHTML(sp, dk));
+    if (anytime.length > 3) h += anytimeBlock;
+    h += tipsHTML();
+    return h.replace('class="blk"', 'class="blk f"');
+  }
+  function tipsHTML() {
+    if (typeof TIPS === 'undefined') return '';
+    return block('Where to check', TIPS.places.length + TIPS.links.length, (TIPS.intro ? '<p>' + esc(TIPS.intro) + '</p>' : '') + '<ul class="plist">' +
+      TIPS.places.map(p => '<li>' + esc(p[0]) + (p[1] ? ': <a href="' + telHref(p[1]) + '">' + esc(p[1]) + '</a>' : '') + '</li>').join('') + '</ul><ul class="plist">' +
+      TIPS.links.map(l => '<li><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a></li>').join('') + '</ul>' + (TIPS.hunch ? '<p>' + esc(TIPS.hunch) + '</p>' : ''));
+  }
+
+  /* ---------- Saved ---------- */
+  /* removed rows keep their place as an Undo line until you leave the tab */
+  function calHTML(keys) {
+    const kept = calendarFor(keys, E);
+    const clash = new Map(); kept.groups.forEach(g => g.entries.forEach(en => clash.set(en.key, en.overlaps)));
+    return calendarFor(keys.concat([...gone]), E).groups.map(g => {
+      const above = [];
+      return '<h3 class="sec">' + esc(dayLong(g.day)) + '</h3>' + g.entries.map(en => {
+        if (gone.has(en.key)) return '<p class="gone"><span>Removed ' + esc(en.item.t) + '</span><button type="button" class="lk" data-undo="' + esc(en.key) + '">Undo</button></p>';
+        const ov = (clash.get(en.key) || []).filter(t => above.includes(t)); above.push(en.item.t); // say it once, on the later item
+        return rowHTML(en.item, {day: g.day, key: en.key, overlaps: ov, needsDay: en.needsDay, mine: true});
+      }).join('');
+    }).join('');
+  }
+  function unknownHTML(unk) {
+    if (!unk.length) return '';
+    return '<p class="warn">Not on this version of the page: ' + esc(unk.map(u => typeof u === 'string' ? u : u.key + ' (' + u.names.join(', ') + ')').join('; ')) + '. Kept in your list.</p>';
+  }
+  const SHARE_ICON = '<svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/></svg>';
+  const sendHTML = () => '<div class="send"><button type="button" class="btn solid" data-act="share">' + SHARE_ICON + '<span>Send my picks</span></button><p class="smsg" role="status"></p></div>';
+  function mineHTML() {
+    const keys = store.keys(); const n = keys.length;
+    let h = '<h2 class="dd">Saved</h2>';
+    if (!n && !gone.size) return h + '<p class="dn">Nothing saved yet. Pick a day above and tap the heart on anything that looks good.</p>';
+    h += '<p class="dn">' + picksText(n) + '. ' + (store.user() === COMBINER ? 'These are already counted in Family.' : 'When your list looks right, send it to the family text.') + '</p>';
+    if (n && !store.user()) h += '<p class="dn"><button type="button" class="lk in" data-act="showwho">Choose your name at the top</button> before you send.</p>';
+    if (n) h += sendHTML();
+    h += calHTML(keys) + unknownHTML(calendarFor(keys, E).unknown);
+    if (n > 4) h += '<div class="again">' + sendHTML() + '</div>';
+    return h;
+  }
+
+  /* ---------- Family ---------- */
+  function familyLists() {
+    const by = new Map();
+    const add = (name, keys) => { if (!by.has(name)) by.set(name, new Set()); keys.forEach(k => by.get(name).add(k)); };
+    if (store.user() && store.count()) add(store.user(), store.keys());
+    store.imports().forEach(l => { if (matchUser(l.name) && l.keys.length) add(l.name, l.keys); });
+    return USERS.filter(u => by.has(u)).map(u => ({name: u, keys: [...by.get(u)]}));
+  }
+  function combineHTML(open) {
+    const imps = store.imports().filter(l => matchUser(l.name));
+    return '<details class="blk f combine" id="combine"' + (open ? ' open' : '') + '><summary><h3>Combine picks</h3></summary><label for="paste" class="lab">Paste a text from the family</label><p class="dn" id="phelp">One message or several at once. The name is read from the text.</p>' +
+      '<textarea id="paste" rows="4" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="phelp perr"></textarea>' +
+      '<p id="perr" class="err" role="alert"></p><button type="button" class="btn solid" data-act="import">Add picks</button>' +
+      (imps.length ? '<ul class="added">' + imps.map(l => '<li><span>' + esc(l.name) + ', ' + picksText(l.keys.length) + '</span><button type="button" class="lk" data-rmimp="' + esc(l.name) + '" aria-label="Remove ' + esc(l.name) + '\u2019s picks">Remove</button></li>').join('') + '</ul>' : '') + '</details>';
+  }
+  function famRow(en, total, withDay) {
+    const it = en.item; const n = en.names.length;
+    return '<tr' + (n > 1 ? ' class="multi"' : '') + '><td data-l="Day" class="c-day">' + (withDay ? esc(dayInfo(en.day).ab + ' ' + dayInfo(en.day).num) : '') + '</td><td data-l="Time" class="c-tm">' + esc(timeCol(it)) + '</td><td data-l="Pick" class="c-ti">' + esc(it.t) + '</td><td data-l="Town" class="c-tn">' + esc(townOf(it)) + '</td><td data-l="Picked by" class="c-wh">' + esc(en.names.join(', ')) + (n > 1 ? ' (' + n + ' of ' + total + ')' : '') + '</td></tr>';
+  }
+  const famHead = '<thead><tr><th>Day</th><th>Time</th><th>Pick</th><th>Town</th><th>Picked by</th></tr></thead>';
+  function familyHTML() {
+    const lists = familyLists(), fam = mergeFamily(lists, E), me = store.user(), sent = store.imports().length > 0;
+    const open = combineOpen === null ? me === COMBINER && !sent : combineOpen;
+    let h = '<h2 class="dd">Family</h2><p class="dn">Everyone\u2019s picks, combined.</p>';
+    if (famMsg) h += '<p class="fmsg" id="fmsg" tabindex="-1">' + esc(famMsg) + (undoImp ? ' <button type="button" class="lk" data-act="undoimp">Undo</button>' : '') + '</p>';
+    if (sent || me === COMBINER) {
+      if (lists.length) h += '<p class="fst"><strong>In:</strong> ' + esc(listText(lists)) + '</p>';
+      h += '<p class="fst">' + (fam.waiting.length ? '<strong>Waiting on</strong> ' + esc(fam.waiting.join(', ')) : 'Everyone\u2019s picks are in.') + '</p>';
+    } else h += '<p>' + COMBINER + ' puts the lists together. To add yours, open <button type="button" class="lk in" data-view="mine">Saved</button> and tap Send my picks.</p>';
+    h += combineHTML(open);
+    if (!sent) return h;
+    if (fam.shared.length) h += '<h3 class="sec">Picked by more than one</h3><table class="ft">' + famHead + '<tbody>' + fam.shared.map(e => famRow(e, fam.total, true)).join('') + '</tbody></table>';
+    if (fam.groups.length) h += '<h3 class="sec">All picks by day</h3><table class="ft">' + famHead + fam.groups.map(g => '<tbody><tr class="dayrow"><th colspan="5" scope="rowgroup">' + esc(dayLong(g.day)) + '</th></tr>' + g.entries.map(e => famRow(e, fam.total, false)).join('') + '</tbody>').join('') + '</table>';
+    return h + unknownHTML(fam.unknown);
+  }
+
+  /* ---------- main render ---------- */
+  function render(keepScroll) {
+    renderTabs(); refreshWho();
+    const main = $('#main');
+    if (view === 'mine') main.innerHTML = mineHTML();
+    else if (view === 'family') main.innerHTML = familyHTML();
+    else main.innerHTML = dayHTML(dayOfView(view));
+    renderNotice(); setHash();
+    document.title = (view === 'mine' ? 'Saved' : view === 'family' ? 'Family' : dayInfo(dayOfView(view)).n) + ' \u00b7 Maple Harbor Weekend';
+    if (!keepScroll) { const h = $('#hd').offsetHeight; if (window.scrollY > h) window.scrollTo(0, h); }
+  }
+  function refreshSaveButtons() {
+    document.querySelectorAll('[data-save]').forEach(b => { const on = store.has(b.dataset.save); b.setAttribute('aria-pressed', on); if (b.dataset.txt) b.querySelector('.hl').textContent = saveLabel(on, b.dataset.lab); else b.setAttribute('aria-label', ariaSave(on, b.dataset.title)); });
+    updateCounts();
+  }
+  function toggleSave(key, btn) {
+    const on = store.toggle(key); const p = parseKey(key);
+    if (on) { gone.delete(key); if (p.day && store.has(p.id)) store.remove(p.id); } // choosing a day replaces a save that had none
+    else if (view === 'mine') gone.add(key);
+    refreshSaveButtons();
+    if (btn && btn.classList) { btn.classList.remove('pop'); void btn.offsetWidth; btn.classList.add('pop'); setTimeout(() => btn.classList.remove('pop'), 200); }
+    if (view === 'mine') render(true);
+    toast(on ? 'Saved' : 'Removed');
+    if (on && !store.user() && !asked) { asked = true; toast('Saved. Choose your name at the top.'); showWho(); }
+  }
+  function removePick(key) {
+    store.remove(key); gone.add(key); render(true);
+    const b = [...document.querySelectorAll('[data-undo]')].find(x => x.dataset.undo === key); if (b) b.focus({preventScroll: true});
+  }
+  function undoRemove(key) {
+    gone.delete(key); if (!store.has(key)) store.toggle(key); render(true);
+    const b = [...document.querySelectorAll('[data-rm]')].find(x => x.dataset.rm === key); if (b) b.focus({preventScroll: true});
+  }
+
+  /* ---------- share ---------- */
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(text).then(() => true, () => false);
+    return Promise.resolve(false);
+  }
+  function fallbackCopy(text) {
+    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) { /* none */ } ta.remove(); return ok;
+  }
+  function doShare(btn) {
+    if (!store.user()) {
+      pendingSend = true; refreshWho(); showWho(); return;
+    }
+    const out = btn && btn.parentNode.querySelector('.smsg'); if (!out) return;
+    const text = readableText(store.name(), store.keys(), E, dateStr());
+    const done = ok => {
+      if (ok) { out.textContent = 'Copied. Paste it into the family text.'; return; }
+      out.innerHTML = 'Could not copy. Select all of this and copy it:<textarea class="man" rows="5" readonly aria-label="Your picks as text"></textarea>'; out.querySelector('textarea').value = text;
+    };
+    const copy = () => copyText(text).then(ok => done(ok || fallbackCopy(text)));
+    if (navigator.share) navigator.share({text}).then(() => { out.textContent = 'Shared.'; }, err => { if (!err || err.name !== 'AbortError') copy(); });
+    else copy();
+  }
+  function showFamMsg(m) { famMsg = m; render(true); const f = $('#fmsg'); if (f) { f.focus({preventScroll: true}); const y = f.getBoundingClientRect().top; if (y < 70 || y > window.innerHeight - 60) window.scrollBy(0, y - 90); } }
+  function doImport() {
+    const plan = importPlan($('#paste').value);
+    if (!plan.added.length) { $('#perr').textContent = importLine(plan) || 'No picks found. Paste the whole message, including the last line that starts with CODE.'; return; }
+    plan.added.forEach(p => store.addImport(p.name, p.keys));
+    undoImp = null; showFamMsg(importLine(plan));
+  }
+  function removeList(name) {
+    undoImp = store.imports().find(l => l.name === name) || null; store.removeImport(name); showFamMsg('Removed ' + name + '.');
+  }
+  function undoList() { const l = undoImp; undoImp = null; if (l) { store.addImport(l.name, l.keys); showFamMsg('Added ' + listText([l]) + '.'); } }
+
+  /* ---------- print ---------- */
+  function printWith(html) { $('#printarea').innerHTML = html; document.body.classList.add('printing'); setTimeout(() => { window.print(); }, 50); }
+  function printAll() { return '<h1>Maple Harbor Weekend, Dec 22\u201327, 2026</h1><p>' + E.length + ' items. Dec 26 is a blocked day in this example. Check times and phone numbers before you go.</p>' + staticListHTML(E); }
+  function fillPrintAll() { $('#printarea').innerHTML = printAll(); }
+  window.addEventListener('beforeprint', () => { if (!document.body.classList.contains('printing')) { fillPrintAll(); document.body.classList.add('printing'); } });
+  window.addEventListener('afterprint', () => { document.body.classList.remove('printing'); $('#printarea').innerHTML = ''; });
+
+  /* ---------- toast ---------- */
+  let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 1800); }
+
+  /* ---------- events ---------- */
+  function leave() { choosing = false; combineOpen = null; pendingSend = false; gone.clear(); famMsg = ''; undoImp = null; }
+  document.addEventListener('click', ev => {
+    const q = s => ev.target.closest(s);
+    let el;
+    if ((el = q('[data-save]'))) { toggleSave(el.dataset.save, el); return; }
+    if ((el = q('[data-x]'))) { const open = el.getAttribute('aria-expanded') !== 'true'; el.setAttribute('aria-expanded', open); const x = document.getElementById(el.getAttribute('aria-controls')); if (x) x.hidden = !open; return; }
+    if ((el = q('[data-user]'))) { chooseUser(el.dataset.user, el); return; }
+    if ((el = q('[data-rmimp]'))) { removeList(el.dataset.rmimp); return; }
+    if ((el = q('[data-rm]'))) { removePick(el.dataset.rm); return; }
+    if ((el = q('[data-undo]'))) { undoRemove(el.dataset.undo); return; }
+    if ((el = q('#combine summary'))) { combineOpen = !el.parentNode.open; return; }
+    if ((el = q('[data-view]'))) { view = el.dataset.view; leave(); render(); return; }
+    if ((el = q('[data-act]'))) {
+      const a = el.dataset.act;
+      if (a === 'share') doShare(el);
+      else if (a === 'import') doImport();
+      else if (a === 'undoimp') undoList();
+      else if (a === 'who') { choosing = true; refreshWho(); const f = $('#who .wbtn[aria-pressed=true]'); if (f) f.focus({preventScroll: true}); }
+      else if (a === 'showwho') showWho();
+      else if (a === 'whono') { choosing = false; refreshWho(); const f = $('#who [data-act=who]'); if (f) f.focus({preventScroll: true}); }
+      else if (a === 'printall') printWith(printAll());
+    }
+  });
+  addEventListener('hashchange', () => { parseHash(); leave(); render(); });
+
+  /* ---------- boot ---------- */
+  parseHash(); if (!/^#/.test(location.hash)) view = todayView();
+  renderHeader(); render(true);
+  document.documentElement.classList.add('js');
+  window.NHW = {store, E, render, setView: v => { view = v; render(); }, getView: () => view, printAllHTML: printAll};
+})();
+
+</script>
+</body>
+</html>
